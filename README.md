@@ -2,6 +2,14 @@
 
 > Production-ready MERN stack infrastructure monitoring and incident management platform built for the **Frigga Cloud Software Developer Intern** technical assessment.
 
+### Interactive Walkthrough & Screenshots
+
+- 🎥 **[Watch Interactive Walkthrough Recording](docs/demo/cloudpulse-walkthrough.webm)** *(GitHub repository `.webm` recording — or replace this link with a Google Drive / Loom share link)*
+
+| Light Mode Dashboard | Active Critical Incident & Outage Sync | Dark Mode Dashboard |
+| :---: | :---: | :---: |
+| ![CloudPulse Light Dashboard](docs/screenshots/dashboard-light.png) | ![CloudPulse Active Incident](docs/screenshots/incident-active.png) | ![CloudPulse Dark Dashboard](docs/screenshots/dashboard-dark.png) |
+
 ---
 
 ## 1. Overview & Problem Statement
