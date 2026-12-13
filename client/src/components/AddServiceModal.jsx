@@ -17,7 +17,10 @@ export default function AddServiceModal({ isOpen, onClose, onSubmit }) {
     if (!isOpen) return;
     setForm(INITIAL_FORM);
     setErrors({});
+  }, [isOpen]);
 
+  useEffect(() => {
+    if (!isOpen) return undefined;
     const onKeyDown = (e) => {
       if (e.key === 'Escape') onClose();
     };

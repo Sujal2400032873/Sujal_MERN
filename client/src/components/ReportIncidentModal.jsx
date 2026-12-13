@@ -21,13 +21,18 @@ export default function ReportIncidentModal({
     setSeverity('major');
     setMessage('');
     setErrors({});
+    // Intentionally initialize only when modal opens; ignore parent re-renders
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [isOpen]);
 
+  useEffect(() => {
+    if (!isOpen) return undefined;
     const onKeyDown = (e) => {
       if (e.key === 'Escape') onClose();
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [isOpen, services, onClose]);
+  }, [isOpen, onClose]);
 
   if (!isOpen) return null;
 
